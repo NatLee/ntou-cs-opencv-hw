@@ -1,7 +1,7 @@
 # CMake build folder
 build/
 
-# Files the programs load at run time; the README says where to get them.
+# Files the programs load at run time; docs/building.md says where to get them.
 # TextDetection: the OCR model from opencv_contrib
 TextDetection/OCRBeamSearch_CNN_model_data.xml.gz
 TextDetection/OCRHMM_transitions_table.xml
